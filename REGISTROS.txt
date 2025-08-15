@@ -1,0 +1,6 @@
+CREDENCIALES 
+ADMINISTRADOR: admin_principal 
+CONTRASEÑA: admin123' SUPERUSER
+
+USUARIO INVITADO: invitado_acceso
+CONTRASEÑA: invitado123
